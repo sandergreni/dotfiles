@@ -1,5 +1,5 @@
 require('options')
-require('keymaps')
 require('lsp')
 require('plugins')
 require('snippets')
+require('keymaps')
