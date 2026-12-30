@@ -1,4 +1,3 @@
-
 vim.o.shiftwidth = 4
 vim.o.tabstop = 4
 vim.o.expandtab = true
@@ -22,15 +21,15 @@ vim.o.completeopt = 'fuzzy,menuone,noinsert,popup'
 
 -- 9 out of 10 times I don't want the next line to be commented if current line is
 vim.api.nvim_create_autocmd('FileType', {
-  callback = function()
-    vim.opt_local.formatoptions:remove('o')
-  end,
+    callback = function ()
+        vim.opt_local.formatoptions:remove('o')
+    end
 })
 
 vim.api.nvim_create_autocmd('TextYankPost', {
-  callback = function()
-    vim.hl.on_yank()
-  end,
+    callback = function ()
+        vim.hl.on_yank()
+    end
 })
 
 -- disable netrw at the very start of your init.lua
