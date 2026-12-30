@@ -1,0 +1,12 @@
+# Adapted from bracketed-paste-url-magic. See that file's
+# comment header for more info.
+
+local -a schema
+schema=(http:// https:// ftp:// ftps:// file:// ssh:// sftp:// magnet:)
+
+if [[ $PASTED = (${(~j:|:)schema})* ]]; then
+  PASTED=${(q-)PASTED}
+  return 1
+fi
+
+return 0
